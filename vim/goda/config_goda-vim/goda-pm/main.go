@@ -75,7 +75,7 @@ func config(ctx context.Context, c *pm.ConfigArgs) (*pm.ConfigReturn, error) {
 
 	tomlFile := "$BASE_DIR/vim.toml"
 	if hasNvim {
-		tomlFile = "$BASE_DIR/tomls/neovim.toml"
+		// tomlFile = "$BASE_DIR/tomls/neovim.toml"
 	}
 	for _, f := range []struct {
 		path    string

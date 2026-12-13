@@ -2,7 +2,7 @@ let $BASE_DIR = expand('~/.vim')
 " exec "source " . $BASE_DIR . "/plugs/startup/startup.vim"
 " luafile $BASE_DIR/dpp/goda_packs.lua
 const s:goda_pm_base = '~/.cache/goda_vime/goda-pm'->expand()
-const s:goda_init_load = '~/.cache/goda-pm'->expand()
+const s:goda_init_load = '~/.cache/goda_vime/goda-pm'->expand()
 " const g:goda_pm#binary = '~/.cache/goda_vim/goda-pm/goda-pm'->expand()
 const g:goda_pm#config_dir = '~/.config/goda_vime/goda-pm'->expand()
 

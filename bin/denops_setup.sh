@@ -33,12 +33,12 @@ cd ${HOME}/.config/goda_vim
 ln -s ${BASE}/../init_goda.vim init.vim
 mkdir goda-cmp
 cd goda-cmp
-ln -s ${BASE}/vim/goda/config_goda-vim/goda-cmp/config.go
-ln -s ${BASE}/vim/goda/config_goda-vim/goda-cmp/main.go
+ln -s ${BASE}/../vim/goda/config_goda-vim/goda-cmp/config.go
+ln -s ${BASE}/../vim/goda/config_goda-vim/goda-cmp/main.go
 cd ..
 mkdir goda-pm
 cd goda-pm
-ln -s ${BASE}/vim/goda/config_goda-vim/goda-pm/main.go
+ln -s ${BASE}/../vim/goda/config_goda-vim/goda-pm/main.go
 cd ${BASE}
 
 mkdir -p ${HOME}/.config/goda_vime
@@ -46,11 +46,11 @@ cd ${HOME}/.config/goda_vime
 ln -s ${BASE}/../init_goda_vime.vim init.vim
 mkdir goda-cmp
 cd goda-cmp
-ln -s ${BASE}/vim/goda/config_goda-vime/goda-cmp/config.go
-ln -s ${BASE}/vim/goda/config_goda-vime/goda-cmp/main.go
+ln -s ${BASE}/../vim/goda/config_goda-vime/goda-cmp/config.go
+ln -s ${BASE}/../vim/goda/config_goda-vime/goda-cmp/main.go
 cd ..
 mkdir goda-pm
 cd goda-pm
-ln -s ${BASE}/vim/goda/config_goda-vime/goda-pm/main.go
+ln -s ${BASE}/../vim/goda/config_goda-vime/goda-pm/main.go
 cd ${BASE}
 

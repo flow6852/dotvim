@@ -1,7 +1,9 @@
 " hook_source {{{
 let s:pum_option = #{
     \   auto_select: v:false,
-    \   max_height: 10
+    \   max_height: 10,
+    \   previewer: 'goda_cmp#get_previewer',
+    \   preview: v:true
     \ }
 call pum#set_option(s:pum_option)
 
