@@ -11,5 +11,9 @@ Move-Item "$HOME\AppData\Local\nvim\init.vim" "$BackupDir\init.vim"
 Move-Item "$HOME\.vim" "$BackupDir\vim"
 
 Copy-Item "..\vimrc" "$HOME\.vimrc"
-Copy-Item "..\init_goda.vim" "$HOME\AppData\Local\nvim\init.vim"
+Copy-Item "..\init_goda.vim" "$HOME\AppData\Local\goda_vim\init.vim"
 Copy-Item "..\vim" "$HOME\.vim" -Recurse
+
+Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-cmp\config.go"
+Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-cmp\main.go"
+Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-pm\main.go"
