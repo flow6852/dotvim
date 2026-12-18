@@ -105,7 +105,7 @@ func main() {
 				"Bypass",
 				"-File",
 				filepath.Join(homedir, ".local", "src", "PowerShellEditorServices", "PowerShellEditorServices", "Start-EditorServices.ps1"),
-				"-BundledModulesPath"
+				"-BundledModulesPath",
 				filepath.Join(homedir, ".local", "src", "PowerShellEditorServices"),
 				"-Stdio",
 			},
