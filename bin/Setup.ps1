@@ -15,5 +15,5 @@ Copy-Item "..\init_goda.vim" "$HOME\AppData\Local\goda_vim\init.vim"
 Copy-Item "..\vim" "$HOME\.vim" -Recurse
 
 Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-cmp\config.go"
-Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-cmp\main.go"
-Copy-Item "..\vim\goda\config_goda-vim\goda-pm\config.go" "$HOME\AppData\Local\goda_vim\goda-pm\main.go"
+Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\main.go" "$HOME\AppData\Local\goda_vim\goda-cmp\main.go"
+Copy-Item "..\vim\goda\config_goda-vim\goda-pm\main.go" "$HOME\AppData\Local\goda_vim\goda-pm\main.go"
