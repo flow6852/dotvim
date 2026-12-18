@@ -101,10 +101,11 @@ func main() {
 				"pwsh",
 				"-NoLogo",
 				"-NoProfile",
-				"-ExtensionPolicy",
+				"-ExecutionPolicy",
 				"Bypass",
 				"-File",
 				filepath.Join(homedir, ".local", "src", "PowerShellEditorServices", "PowerShellEditorServices", "Start-EditorServices.ps1"),
+				"-BundledModulesPath"
 				filepath.Join(homedir, ".local", "src", "PowerShellEditorServices"),
 				"-Stdio",
 			},
