@@ -73,7 +73,7 @@ func config(ctx context.Context, c *pm.ConfigArgs) (*pm.ConfigReturn, error) {
 	var hooksFiles []string
 	var multipleHooks []pm.MultipleHook
 
-	tomlFile := "$BASE_DIR/vim.toml"
+	// tomlFile = "$BASE_DIR/tomls/vim.toml"
 	if hasNvim {
 		// tomlFile = "$BASE_DIR/tomls/neovim.toml"
 	}
@@ -84,7 +84,6 @@ func config(ctx context.Context, c *pm.ConfigArgs) (*pm.ConfigReturn, error) {
 		{"$BASE_DIR/tomls/lazy.toml", pm.Plugin{"lazy": true}},
 		{"$BASE_DIR/goda/tomls/goda-pm.toml", pm.Plugin{"lazy": true}},
 		{"$BASE_DIR/goda/tomls/goda-cmp.toml", pm.Plugin{"lazy": true}},
-		{tomlFile, pm.Plugin{"lazy": true}},
 	} {
 		t, err := toml.Load(ctx, c.Host, f.path, f.options)
 		if err != nil {

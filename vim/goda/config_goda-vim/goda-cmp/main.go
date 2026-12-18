@@ -97,7 +97,17 @@ func main() {
 	if direrr == nil {
 		b.AddSource(lsp.New(lsp.Params{
 			Name:        "powershell_es",
-			Command:     []string{filepath.Join(homedir, ".local", "src", "PowerShellEditorServices")},
+			Command:     []string{
+				"pwsh",
+				"-NoLogo",
+				"-NoProfile",
+				"-ExtensionPolicy",
+				"Bypass",
+				"-File",
+				filepath.Join(homedir, ".local", "src", "PowerShellEditorServices", "PowerShellEditorServices", "Start-EditorServices.ps1"),
+				filepath.Join(homedir, ".local", "src", "PowerShellEditorServices"),
+				"-Stdio",
+			},
 			Filetypes:   []string{"powershell", "ps1"},
 		}))
 	}
