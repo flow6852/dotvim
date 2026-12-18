@@ -3,11 +3,11 @@ $BackupDir="$HOME\.cache\nvim\old"
 New-Item $BackupDir -Type directory
 
 Remove-Item "$BackupDir\vimrc"
-Remove-Item "$BackupDir\init.vim"
+Remove-Item "$BackupDir\goda_vim" -Recurse
 Remove-Item "$BackupDir\vim" -Recurse
 
 Move-Item "$HOME\.vimrc" "$BackupDir\vimrc"
-Move-Item "$HOME\AppData\Local\nvim\init.vim" "$BackupDir\init.vim"
+Move-Item "$HOME\AppData\Local\goda_vim" "$BackupDir\goda_vim"
 Move-Item "$HOME\.vim" "$BackupDir\vim"
 
 Copy-Item "..\vimrc" "$HOME\.vimrc"
@@ -16,4 +16,4 @@ Copy-Item "..\vim" "$HOME\.vim" -Recurse
 
 Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-cmp\config.go"
 Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-cmp\main.go"
-Copy-Item "..\vim\goda\config_goda-vim\goda-cmp\config.go" "$HOME\AppData\Local\goda_vim\goda-pm\main.go"
+Copy-Item "..\vim\goda\config_goda-vim\goda-pm\config.go" "$HOME\AppData\Local\goda_vim\goda-pm\main.go"
